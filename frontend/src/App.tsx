@@ -18,6 +18,7 @@ import HospitalDashboard from "./pages/hospital/HospitalDashboard";
 import HospitalStaff from "./pages/hospital/HospitalStaff";
 import HospitalPatients from "./pages/hospital/HospitalPatients";
 import HospitalSettings from "./pages/hospital/HospitalSettings";
+import HospitalLocalTraining from "./pages/hospital/HospitalLocalTraining";
 
 // Doctor Pages
 import DoctorDashboard from "./pages/doctor/DoctorDashboard";
@@ -132,6 +133,14 @@ function App() {
             element={
               <RoleRoute allowedRoles={['HOSPITAL_ADMIN', 'SYSTEM_ADMIN']}>
                 <HospitalSettings />
+              </RoleRoute>
+            }
+          />
+          <Route
+            path="/hospital/training"
+            element={
+              <RoleRoute allowedRoles={['HOSPITAL_ADMIN', 'SYSTEM_ADMIN']}>
+                <HospitalLocalTraining />
               </RoleRoute>
             }
           />

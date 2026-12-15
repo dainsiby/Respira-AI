@@ -11,7 +11,8 @@ import {
   LogOut,
   Shield,
   Stethoscope,
-  Radio
+  Radio,
+  Cpu
 } from 'lucide-react';
 
 interface AppShellProps {
@@ -35,6 +36,7 @@ export const AppShell: React.FC<AppShellProps> = ({ children }) => {
       case 'HOSPITAL_ADMIN':
         return [
           { label: 'Overview', path: '/hospital/dashboard', icon: <Activity size={18} /> },
+          { label: 'Local AI Training', path: '/hospital/training', icon: <Cpu size={18} /> },
           { label: 'Staff Management', path: '/hospital/staff', icon: <UserCheck size={18} /> },
           { label: 'Patient Directory', path: '/hospital/patients', icon: <Users size={18} /> },
         ];

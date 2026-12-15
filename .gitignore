@@ -38,13 +38,11 @@ scratch/
 .env.development
 .env.production
 !.env.example
+!**/.env.example
 
 # Clinical Imaging & DICOM Data
 *.dcm
 *.dicom
-*.png
-*.jpg
-*.jpeg
 hospital-node/storage/incoming_xrays/*
 !hospital-node/storage/incoming_xrays/.gitkeep
 hospital-node/storage/processed_xrays/*
