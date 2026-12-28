@@ -11,6 +11,7 @@ import { Login } from './pages/Login';
 import { HospitalDashboard } from './pages/hospital/Dashboard';
 import { StaffManagement } from './pages/hospital/Staff';
 import { HospitalPatients } from './pages/hospital/Patients';
+import { LocalTraining } from './pages/hospital/LocalTraining';
 
 // Doctor Pages
 import { DoctorDashboard } from './pages/doctor/Dashboard';
@@ -42,6 +43,7 @@ export const App: React.FC = () => {
             {/* Hospital Admin Routes */}
             <Route element={<RoleRoute allowedRoles={['HOSPITAL_ADMIN']} />}>
               <Route path="/hospital/dashboard" element={<HospitalDashboard />} />
+              <Route path="/hospital/training" element={<LocalTraining />} />
               <Route path="/hospital/staff" element={<StaffManagement />} />
               <Route path="/hospital/patients" element={<HospitalPatients />} />
             </Route>

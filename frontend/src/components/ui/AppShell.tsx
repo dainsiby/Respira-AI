@@ -38,6 +38,7 @@ export const AppShell: React.FC<AppShellProps> = ({ children, title }) => {
                     { label: 'Hospital Dashboard', path: '/hospital/dashboard', icon: '🏥' },
                     { label: 'Patient Directory', path: '/hospital/patients', icon: '📋' },
                     { label: 'Clinical Staff', path: '/hospital/staff', icon: '🧑‍⚕️' },
+                    { label: 'Local AI Training', path: '/hospital/training', icon: '🧠' },
                     { label: 'Hospital Settings', path: '/hospital/settings', icon: '⚙️' },
                 ];
             case 'DOCTOR':
